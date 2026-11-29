@@ -3,7 +3,7 @@
 Code and aggregate results for the paper *Cross-Modal Consistency Graphs: specifying, verifying and evolving
 cross-modal consistency in multimodal AI systems* (submitted to the Journal of Systems and Software).
 
-DOI: **10.5281/zenodo.XXXXXXX** (to be added)
+DOI: **10.5281/zenodo.101** (to be added)
 
 ## Contents
 | Path | What |
