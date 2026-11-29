@@ -9,5 +9,5 @@ authors:
 version: "1.0.0"
 date-released: "2026-11-29"
 license: MIT
-repository-code: "https://github.com/<YOUR-USER>/cmcg-lavdf"
-# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release (see docs/ZENODO.md)
+repository-code: "https://github.com/ashishdwi/cmcg-lavdf"
+# doi: "10.5281/zenodo.101"   # add after the Zenodo release (see docs/ZENODO.md)
