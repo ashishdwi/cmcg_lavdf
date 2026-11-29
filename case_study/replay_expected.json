@@ -1,0 +1,25 @@
+{
+ "full_compile": {
+  "elapsed_s": 0.00037624300000516087,
+  "recompiled": 5,
+  "reused": 0,
+  "total": 5
+ },
+ "edits": {
+  "threshold 3 -> 2 (LS_SyncConf)": {
+   "recompiled": 1,
+   "reused": 4,
+   "total": 5
+  },
+  "threshold 0.25 -> 0.30 (DC_ClipB32)": {
+   "recompiled": 1,
+   "reused": 4,
+   "total": 5
+  },
+  "offset 6 -> 4 (LS_Offset)": {
+   "recompiled": 1,
+   "reused": 4,
+   "total": 5
+  }
+ }
+}

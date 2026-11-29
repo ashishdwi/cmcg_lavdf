@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this repository."
+title: "Cross-Modal Consistency Graphs (CMCG): replication package for the LAV-DF study"
+type: software
+authors:
+  - family-names: Dwivedi
+    given-names: Ashish Kumar
+    affiliation: "The LNM Institute of Information Technology, Jaipur, India"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/<YOUR-USER>/cmcg-lavdf"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release (see docs/ZENODO.md)
