@@ -1,0 +1,2 @@
+Classical edge alone (raw) TPR@1%FPR = 0.011 | TPR@5%FPR = 0.062
+SyncNet mean edge alone (raw) TPR@1%FPR = 0.015 | TPR@5%FPR = 0.055

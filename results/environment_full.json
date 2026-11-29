@@ -1,0 +1,39 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "opencv": "5.1.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "syncnet_commit": "907c0b579c2e2d83f0eae1b2ac9e720cde4e5623",
+  "syncnet_weights_md5": "18ca560806e2e6c964bdce5a6b947428",
+  "smoke_test": false,
+  "config": {
+    "METADATA": "/content/LAVDF/LAV-DF/metadata.json",
+    "SEED": 1337,
+    "CALIB_SPLIT": "dev",
+    "TEST_SPLIT": "test",
+    "N_TEST": {
+      "genuine": 200,
+      "visual_only": 50,
+      "audio_only": 50,
+      "both": 200
+    },
+    "N_CALIB": {
+      "genuine": 60,
+      "visual_only": 15,
+      "audio_only": 15,
+      "both": 60
+    },
+    "PLAN_ONLY": false,
+    "ORIENT_UNIMODAL_ON_CALIB": true,
+    "MAX_FRAMES": 500,
+    "LM_STRIDE": 1,
+    "N_BOOT": 2000,
+    "W_V": 0.25,
+    "W_A": 0.25,
+    "W_C": 0.5,
+    "RELEASE_PER_CLIP": false
+  }
+}
