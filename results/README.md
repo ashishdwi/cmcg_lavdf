@@ -1,6 +1,6 @@
-# Aggregate results
+Aggregate CSV/TXT/JSON/PNG/PDF outputs of the full runs.
 
-Aggregate CSV/TXT/JSON/PNG outputs of the full runs. LAV-DF files carry the suffix `_full`; FakeAVCeleb files carry `_favc_full`
-(add them from `cmcg_favc_backup/results` of the FakeAVCeleb run: metrics, paired differences, audit rates, regression gate, environment, figure).
+- LAV-DF files carry the suffix `_full`.
+- FakeAVCeleb files carry the suffix `_favc_full` (metrics, paired differences, audit rates, regression gate, environment, per-type tables). `figure_main_paper_favc.png` and `.pdf` are the FakeAVCeleb version of the main figure.
 
-Do NOT add `features_raw_*.csv`, `wanted_files.txt`, videos, archives, or any dataset download link (dataset terms).
+Not included: per-clip feature files (`features_raw_*.csv`), `wanted_files.txt`, videos, archives, and any dataset download link. LAV-DF and FakeAVCeleb must be obtained from their original providers under their own terms.
