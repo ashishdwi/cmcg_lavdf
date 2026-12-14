@@ -1,0 +1,9 @@
+,audio_only,both,genuine,visual_only
+VisualPlausibility (V),0.0,0.032,0.016,0.063
+AudioPlausibility (A),0.737,0.277,0.031,0.011
+LipSync mean (C_sn_mean),0.96,0.011,0.026,0.116
+LipSync worst-window (C_sn_min),0.97,0.011,0.036,0.084
+ANY,0.99,0.298,0.073,0.168
+UNIMODAL_ANY,0.737,0.277,0.047,0.074
+SYNC_ANY,0.97,0.021,0.036,0.116
+SYNC_ONLY,0.253,0.021,0.026,0.095

@@ -1,0 +1,8 @@
+baseline,candidate,dAUC,ci,p
+"Unimodal-only (V,A)","CMCG fixed w, classical C_va (paper Sec.7)",-0.13423974692181997,"[-0.192, -0.078]",0.0
+"Unimodal-only (V,A)","CMCG fixed w, learned C_va (mean)",0.0018375056472639993,"[-0.043, +0.045]",0.917
+"Unimodal-only (V,A)","CMCG calibrated w, learned C_va",0.05872844439349534,"[+0.020, +0.097]",0.002
+"Learned edge alone (SyncNet, mean)","CMCG fixed w, learned C_va (mean)",0.04800764602078968,"[+0.026, +0.071]",0.001
+"Learned edge alone (SyncNet, mean)","CMCG calibrated w, learned C_va",0.10489858476702102,"[+0.065, +0.147]",0.0
+"CMCG fixed w, classical C_va (paper Sec.7)","CMCG fixed w, learned C_va (mean)",0.136077252569084,"[+0.081, +0.189]",0.0
+"CMCG fixed w, learned C_va (mean)","CMCG fixed w, learned C_va (worst window)",-0.006869594239249103,"[-0.023, +0.009]",0.402
